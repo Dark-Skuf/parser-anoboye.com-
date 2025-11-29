@@ -7,6 +7,7 @@ url = "https://anoboye.com/the-eminence-in-shadow-season-1-dub"
 
 
 with sync_playwright() as p:
+    # browser initialization
     browser = p.chromium.launch()
     page = browser.new_page()
 
